@@ -6,9 +6,9 @@
   "homepage": "https://github.com/AngellusMortis/factorio-interstellar-travel",
   "description": "Adds up to 3 new star systems to help organize planet mods and add an extra layer of depth to space logistics requiring interstellar travel between the systems.",
   "contact": "",
-  "factorio_version": "2.0",
+  "factorio_version": "2.1",
   "dependencies": [
-    "base >= 2.0.20",
+    "base >= 2.1.0",
     "PlanetsLib >= 1.9.0",
     "space-age",
     "? any-planet-start",
